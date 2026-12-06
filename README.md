@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |SANJEEV.R | **Reg. No.:** |26018056 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |5\12\2026 | **Batch / Section:** | |
 
 ---
 
